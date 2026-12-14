@@ -1,0 +1,1516 @@
+{
+ "collection": "color",
+ "modes": [
+  {
+   "modeId": "default",
+   "name": "Default"
+  }
+ ],
+ "variableCount": 94,
+ "variables": [
+  {
+   "name": "color/brand/1",
+   "resolvedType": "COLOR",
+   "description": "主色 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.913725,
+     "g": 0.945098,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-1)"
+   }
+  },
+  {
+   "name": "color/brand/2",
+   "resolvedType": "COLOR",
+   "description": "主色 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.717647,
+     "g": 0.827451,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-2)"
+   }
+  },
+  {
+   "name": "color/brand/3",
+   "resolvedType": "COLOR",
+   "description": "主色 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.521569,
+     "g": 0.705882,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-3)"
+   }
+  },
+  {
+   "name": "color/brand/4",
+   "resolvedType": "COLOR",
+   "description": "主色 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.333333,
+     "g": 0.588235,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-4)"
+   }
+  },
+  {
+   "name": "color/brand/5",
+   "resolvedType": "COLOR",
+   "description": "主色 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.207843,
+     "g": 0.494118,
+     "b": 0.956863,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-5)"
+   }
+  },
+  {
+   "name": "color/brand/6",
+   "resolvedType": "COLOR",
+   "description": "主色 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.121569,
+     "g": 0.435294,
+     "b": 0.921569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-6)"
+   }
+  },
+  {
+   "name": "color/brand/7",
+   "resolvedType": "COLOR",
+   "description": "主色 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.007843,
+     "g": 0.32549,
+     "b": 0.764706,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-7)"
+   }
+  },
+  {
+   "name": "color/brand/8",
+   "resolvedType": "COLOR",
+   "description": "主色 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.243137,
+     "b": 0.592157,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-8)"
+   }
+  },
+  {
+   "name": "color/brand/9",
+   "resolvedType": "COLOR",
+   "description": "主色 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.164706,
+     "b": 0.423529,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-9)"
+   }
+  },
+  {
+   "name": "color/brand/10",
+   "resolvedType": "COLOR",
+   "description": "主色 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.086275,
+     "b": 0.258824,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-10)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/1",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.933333,
+     "g": 0.937255,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-1)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/2",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.792157,
+     "g": 0.8,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-2)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/3",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.654902,
+     "g": 0.658824,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-3)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/4",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.541176,
+     "g": 0.521569,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-4)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/5",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.462745,
+     "g": 0.396078,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-5)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/6",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.419608,
+     "g": 0.305882,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-6)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/7",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.329412,
+     "g": 0.196078,
+     "b": 0.835294,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-7)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/8",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.25098,
+     "g": 0.078431,
+     "b": 0.694118,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-8)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/9",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.172549,
+     "g": 0.0,
+     "b": 0.521569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-9)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-1/10",
+   "resolvedType": "COLOR",
+   "description": "辅助色 1 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.094118,
+     "g": 0.0,
+     "b": 0.321569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-1-10)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/1",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.819608,
+     "g": 1.0,
+     "b": 0.905882,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-1)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/2",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.647059,
+     "g": 0.913725,
+     "b": 0.780392,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-2)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/3",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.494118,
+     "g": 0.819608,
+     "b": 0.662745,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-3)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/4",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.345098,
+     "g": 0.733333,
+     "b": 0.560784,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-4)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/5",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.203922,
+     "g": 0.666667,
+     "b": 0.482353,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-5)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/6",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.054902,
+     "g": 0.623529,
+     "b": 0.431373,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-6)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/7",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.486275,
+     "b": 0.329412,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-7)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/8",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.364706,
+     "b": 0.243137,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-8)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/9",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.25098,
+     "b": 0.164706,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-9)"
+   }
+  },
+  {
+   "name": "color/brand-secondary-2/10",
+   "resolvedType": "COLOR",
+   "description": "辅助色 2 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.141176,
+     "b": 0.086275,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-secondary-2-10)"
+   }
+  },
+  {
+   "name": "color/brand-accent/1",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.937255,
+     "b": 0.913725,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-1)"
+   }
+  },
+  {
+   "name": "color/brand-accent/2",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.8,
+     "b": 0.72549,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-2)"
+   }
+  },
+  {
+   "name": "color/brand-accent/3",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.654902,
+     "b": 0.521569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-3)"
+   }
+  },
+  {
+   "name": "color/brand-accent/4",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.992157,
+     "g": 0.509804,
+     "b": 0.313725,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-4)"
+   }
+  },
+  {
+   "name": "color/brand-accent/5",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.941176,
+     "g": 0.411765,
+     "b": 0.180392,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-5)"
+   }
+  },
+  {
+   "name": "color/brand-accent/6",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.909804,
+     "g": 0.34902,
+     "b": 0.047059,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-6)"
+   }
+  },
+  {
+   "name": "color/brand-accent/7",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.717647,
+     "g": 0.258824,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-7)"
+   }
+  },
+  {
+   "name": "color/brand-accent/8",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.545098,
+     "g": 0.188235,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-8)"
+   }
+  },
+  {
+   "name": "color/brand-accent/9",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.380392,
+     "g": 0.121569,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-9)"
+   }
+  },
+  {
+   "name": "color/brand-accent/10",
+   "resolvedType": "COLOR",
+   "description": "强调色 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.223529,
+     "g": 0.054902,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-brand-accent-10)"
+   }
+  },
+  {
+   "name": "color/neutral/1",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.980392,
+     "g": 0.992157,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-1)"
+   }
+  },
+  {
+   "name": "color/neutral/2",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.890196,
+     "g": 0.901961,
+     "b": 0.917647,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-2)"
+   }
+  },
+  {
+   "name": "color/neutral/3",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.807843,
+     "g": 0.815686,
+     "b": 0.831373,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-3)"
+   }
+  },
+  {
+   "name": "color/neutral/4",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.721569,
+     "g": 0.733333,
+     "b": 0.745098,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-4)"
+   }
+  },
+  {
+   "name": "color/neutral/5",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.639216,
+     "g": 0.65098,
+     "b": 0.662745,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-5)"
+   }
+  },
+  {
+   "name": "color/neutral/6",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.556863,
+     "g": 0.568627,
+     "b": 0.584314,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-6)"
+   }
+  },
+  {
+   "name": "color/neutral/7",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.478431,
+     "g": 0.490196,
+     "b": 0.501961,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-7)"
+   }
+  },
+  {
+   "name": "color/neutral/8",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.403922,
+     "g": 0.411765,
+     "b": 0.427451,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-8)"
+   }
+  },
+  {
+   "name": "color/neutral/9",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.329412,
+     "g": 0.341176,
+     "b": 0.352941,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-9)"
+   }
+  },
+  {
+   "name": "color/neutral/10",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.258824,
+     "g": 0.266667,
+     "b": 0.278431,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-10)"
+   }
+  },
+  {
+   "name": "color/neutral/11",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 11 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.192157,
+     "g": 0.2,
+     "b": 0.211765,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-11)"
+   }
+  },
+  {
+   "name": "color/neutral/12",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 12 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.12549,
+     "g": 0.133333,
+     "b": 0.145098,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-12)"
+   }
+  },
+  {
+   "name": "color/neutral/13",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 13 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.066667,
+     "g": 0.07451,
+     "b": 0.082353,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-13)"
+   }
+  },
+  {
+   "name": "color/neutral/14",
+   "resolvedType": "COLOR",
+   "description": "中性色 第 14 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.015686,
+     "g": 0.023529,
+     "b": 0.027451,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-neutral-14)"
+   }
+  },
+  {
+   "name": "color/success/1",
+   "resolvedType": "COLOR",
+   "description": "成功 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.839216,
+     "g": 1.0,
+     "b": 0.862745,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-1)"
+   }
+  },
+  {
+   "name": "color/success/2",
+   "resolvedType": "COLOR",
+   "description": "成功 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.647059,
+     "g": 0.92549,
+     "b": 0.698039,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-2)"
+   }
+  },
+  {
+   "name": "color/success/3",
+   "resolvedType": "COLOR",
+   "description": "成功 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.498039,
+     "g": 0.831373,
+     "b": 0.564706,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-3)"
+   }
+  },
+  {
+   "name": "color/success/4",
+   "resolvedType": "COLOR",
+   "description": "成功 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.352941,
+     "g": 0.74902,
+     "b": 0.447059,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-4)"
+   }
+  },
+  {
+   "name": "color/success/5",
+   "resolvedType": "COLOR",
+   "description": "成功 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.215686,
+     "g": 0.682353,
+     "b": 0.352941,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-5)"
+   }
+  },
+  {
+   "name": "color/success/6",
+   "resolvedType": "COLOR",
+   "description": "成功 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.086275,
+     "g": 0.639216,
+     "b": 0.290196,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-6)"
+   }
+  },
+  {
+   "name": "color/success/7",
+   "resolvedType": "COLOR",
+   "description": "成功 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.498039,
+     "b": 0.211765,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-7)"
+   }
+  },
+  {
+   "name": "color/success/8",
+   "resolvedType": "COLOR",
+   "description": "成功 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.376471,
+     "b": 0.14902,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-8)"
+   }
+  },
+  {
+   "name": "color/success/9",
+   "resolvedType": "COLOR",
+   "description": "成功 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.258824,
+     "b": 0.094118,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-9)"
+   }
+  },
+  {
+   "name": "color/success/10",
+   "resolvedType": "COLOR",
+   "description": "成功 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.145098,
+     "b": 0.039216,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-success-10)"
+   }
+  },
+  {
+   "name": "color/warning/1",
+   "resolvedType": "COLOR",
+   "description": "警告 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.964706,
+     "b": 0.921569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-1)"
+   }
+  },
+  {
+   "name": "color/warning/2",
+   "resolvedType": "COLOR",
+   "description": "警告 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.882353,
+     "b": 0.74902,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-2)"
+   }
+  },
+  {
+   "name": "color/warning/3",
+   "resolvedType": "COLOR",
+   "description": "警告 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.796078,
+     "b": 0.556863,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-3)"
+   }
+  },
+  {
+   "name": "color/warning/4",
+   "resolvedType": "COLOR",
+   "description": "警告 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.713725,
+     "b": 0.352941,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-4)"
+   }
+  },
+  {
+   "name": "color/warning/5",
+   "resolvedType": "COLOR",
+   "description": "警告 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.980392,
+     "g": 0.654902,
+     "b": 0.2,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-5)"
+   }
+  },
+  {
+   "name": "color/warning/6",
+   "resolvedType": "COLOR",
+   "description": "警告 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.960784,
+     "g": 0.619608,
+     "b": 0.043137,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-6)"
+   }
+  },
+  {
+   "name": "color/warning/7",
+   "resolvedType": "COLOR",
+   "description": "警告 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.745098,
+     "g": 0.47451,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-7)"
+   }
+  },
+  {
+   "name": "color/warning/8",
+   "resolvedType": "COLOR",
+   "description": "警告 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.560784,
+     "g": 0.352941,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-8)"
+   }
+  },
+  {
+   "name": "color/warning/9",
+   "resolvedType": "COLOR",
+   "description": "警告 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.388235,
+     "g": 0.235294,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-9)"
+   }
+  },
+  {
+   "name": "color/warning/10",
+   "resolvedType": "COLOR",
+   "description": "警告 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.215686,
+     "g": 0.12549,
+     "b": 0.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-warning-10)"
+   }
+  },
+  {
+   "name": "color/error/1",
+   "resolvedType": "COLOR",
+   "description": "错误 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.92549,
+     "b": 0.913725,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-1)"
+   }
+  },
+  {
+   "name": "color/error/2",
+   "resolvedType": "COLOR",
+   "description": "错误 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.756863,
+     "b": 0.721569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-2)"
+   }
+  },
+  {
+   "name": "color/error/3",
+   "resolvedType": "COLOR",
+   "description": "错误 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 1.0,
+     "g": 0.568627,
+     "b": 0.521569,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-3)"
+   }
+  },
+  {
+   "name": "color/error/4",
+   "resolvedType": "COLOR",
+   "description": "错误 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.968627,
+     "g": 0.388235,
+     "b": 0.345098,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-4)"
+   }
+  },
+  {
+   "name": "color/error/5",
+   "resolvedType": "COLOR",
+   "description": "错误 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.905882,
+     "g": 0.254902,
+     "b": 0.227451,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-5)"
+   }
+  },
+  {
+   "name": "color/error/6",
+   "resolvedType": "COLOR",
+   "description": "错误 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.862745,
+     "g": 0.14902,
+     "b": 0.14902,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-6)"
+   }
+  },
+  {
+   "name": "color/error/7",
+   "resolvedType": "COLOR",
+   "description": "错误 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.701961,
+     "g": 0.0,
+     "b": 0.058824,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-7)"
+   }
+  },
+  {
+   "name": "color/error/8",
+   "resolvedType": "COLOR",
+   "description": "错误 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.537255,
+     "g": 0.0,
+     "b": 0.035294,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-8)"
+   }
+  },
+  {
+   "name": "color/error/9",
+   "resolvedType": "COLOR",
+   "description": "错误 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.380392,
+     "g": 0.0,
+     "b": 0.015686,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-9)"
+   }
+  },
+  {
+   "name": "color/error/10",
+   "resolvedType": "COLOR",
+   "description": "错误 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.227451,
+     "g": 0.0,
+     "b": 0.003922,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-error-10)"
+   }
+  },
+  {
+   "name": "color/info/1",
+   "resolvedType": "COLOR",
+   "description": "信息 第 1 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.917647,
+     "g": 0.968627,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-1)"
+   }
+  },
+  {
+   "name": "color/info/2",
+   "resolvedType": "COLOR",
+   "description": "信息 第 2 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.733333,
+     "g": 0.894118,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-2)"
+   }
+  },
+  {
+   "name": "color/info/3",
+   "resolvedType": "COLOR",
+   "description": "信息 第 3 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.533333,
+     "g": 0.819608,
+     "b": 1.0,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-3)"
+   }
+  },
+  {
+   "name": "color/info/4",
+   "resolvedType": "COLOR",
+   "description": "信息 第 4 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.34902,
+     "g": 0.745098,
+     "b": 0.980392,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-4)"
+   }
+  },
+  {
+   "name": "color/info/5",
+   "resolvedType": "COLOR",
+   "description": "信息 第 5 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.207843,
+     "g": 0.686275,
+     "b": 0.937255,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-5)"
+   }
+  },
+  {
+   "name": "color/info/6",
+   "resolvedType": "COLOR",
+   "description": "信息 第 6 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.054902,
+     "g": 0.647059,
+     "b": 0.913725,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-6)"
+   }
+  },
+  {
+   "name": "color/info/7",
+   "resolvedType": "COLOR",
+   "description": "信息 第 7 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.501961,
+     "b": 0.713725,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-7)"
+   }
+  },
+  {
+   "name": "color/info/8",
+   "resolvedType": "COLOR",
+   "description": "信息 第 8 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.376471,
+     "b": 0.541176,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-8)"
+   }
+  },
+  {
+   "name": "color/info/9",
+   "resolvedType": "COLOR",
+   "description": "信息 第 9 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.254902,
+     "b": 0.376471,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-9)"
+   }
+  },
+  {
+   "name": "color/info/10",
+   "resolvedType": "COLOR",
+   "description": "信息 第 10 级",
+   "valuesByMode": {
+    "default": {
+     "r": 0.0,
+     "g": 0.141176,
+     "b": 0.215686,
+     "a": 1.0
+    }
+   },
+   "codeSyntax": {
+    "WEB": "var(--color-info-10)"
+   }
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+# 变异测试运行记录（由 tools/mutate.py 直接写出，纯 LF）
+# 说明：下面每条 CAUGHT 都是【故意改坏】后验收正确地变红了，这是它应该有的样子。
+#       要看的是 MISSED（该红没红）与 INVALID（变异没生效）。
+#
+[CAUGHT] M01 10 级体系的基准色从第 6 级挪到第 5 级
+[CAUGHT] M02b 中性色 14 级全部压成同一明度，档位失去区分
+[CAUGHT] M03 正文对比度阈值从 4.5 放宽到 4.0
+[CAUGHT] M04 大字号阈值从 3.0 放宽到 2.0
+[CAUGHT] M05 通过与禁止两个标签互换
+[CAUGHT] M06 Figma 集合名从 color 改成 colors
+[CAUGHT] M07 中性色多生成一级（15 级），与工单要求的 14 级不符
+[CAUGHT] M08 恢复逐通道截断（浅档色相会漂到青色）
+[CAUGHT] M09 对比度分子分母取反，结果小于 1
+[CAUGHT] M10 CIEDE2000 的 G 因子写死为 0
+[CAUGHT] M11 CSV 换行改回 CRLF，跨平台校验和会不符
+[CAUGHT] M12 色值表 CMYK 列改成另一种写法，重算对不上
+[CAUGHT] M13 专色参考丢掉档位号，94 个颜色出现重号
+[CAUGHT] M14 Figma 载荷里自报的变量数与实际不符
+
+CAUGHT 14 / MISSED 0 / INVALID 0 / TOTAL 14
+MUTATION 抓到 14 / 漏检 0 / 失效 0 / 共 14
+交付树只读校验：通过（前后 sha256 相同 14d30e530be00156）

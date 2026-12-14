@@ -1,0 +1,64 @@
+{
+ "brand": [
+  {
+   "key": "brand",
+   "name": "主色",
+   "hex": "#1F6FEB",
+   "role": "主色（占位，取自标志主稿）；主按钮、链接、选中态"
+  },
+  {
+   "key": "brand-secondary-1",
+   "name": "辅助色 1",
+   "hex": "#6B4EFF",
+   "role": "辅助色 1；次级强调、图表系列 2"
+  },
+  {
+   "key": "brand-secondary-2",
+   "name": "辅助色 2",
+   "hex": "#0E9F6E",
+   "role": "辅助色 2；正向辅助、图表系列 3"
+  },
+  {
+   "key": "brand-accent",
+   "name": "强调色",
+   "hex": "#E8590C",
+   "role": "强调色；仅用于关键 CTA 与提醒标记，面积受控"
+  }
+ ],
+ "semantic": [
+  {
+   "key": "success",
+   "name": "成功",
+   "hex": "#16A34A"
+  },
+  {
+   "key": "warning",
+   "name": "警告",
+   "hex": "#F59E0B"
+  },
+  {
+   "key": "error",
+   "name": "错误",
+   "hex": "#DC2626"
+  },
+  {
+   "key": "info",
+   "name": "信息",
+   "hex": "#0EA5E9"
+  }
+ ],
+ "neutral": {
+  "levels": 14,
+  "hue": 255.0,
+  "chroma": 0.006,
+  "L_top": 0.992,
+  "L_bottom": 0.118
+ },
+ "sums_skip_names": [
+  "ACCEPTANCE.md",
+  "docs/verify_win.log",
+  "docs/verify_ubuntu.log",
+  "docs/verify_mutate.log",
+  "docs/verify_inject.log"
+ ]
+}

@@ -1,0 +1,83 @@
+# Ubuntu 侧完整运行记录
+#
+# 生成时间：2026-12-14 14:27:49
+# 跑法：把交付 zip 解压到全新空目录，按下面顺序执行。
+#
+# 两条如实说明：
+#   1) docs/color_table.xlsx 两平台字节数不同（Windows 18303 / Ubuntu 18301），
+#      因为 openpyxl 写出的 xlsx 是 zip 容器，条目带本地时间戳与平台相关字段。
+#      所以它进 zip 但不进 SHA256SUMS，改比单元格值；其余 7 份产物两平台逐字节完全相同。
+#   2) 本文件与 verify_win.log 是最后加入 docs/ 的，所以日志里「受检文件 N」
+#      比最终包内实际可扫描文件数少 2。
+# 本文件不记录交付 zip 自身的字节数与 sha256（写在交付说明里，包内自指会自相矛盾）。
+#
+### 环境
+OS=Linux 7.0.0-38-generic  Python=Python 3.12.3
+
+### sha256sum -c SHA256SUMS（解压后首次）
+tools/inject.py: OK
+tools/make_zip.py: OK
+tools/mutate.py: OK
+tools/verify.py: OK
+OK=37  BAD=0
+
+### python3 tools/verify.py
+[PASS] [AC1] 变量总数等于工单要求的 94 | 变量数=94 期望=94
+[PASS] [AC1] 品牌色四支各 10 级 | 逐支计数={"brand": 10, "brand-secondary-1": 10, "brand-secondary-2": 10, "brand-accent": 10} 期望每支=10
+[PASS] [AC1] 语义色四类各 10 级 | 逐类计数={"success": 10, "warning": 10, "error": 10, "info": 10} 期望每类=10
+[PASS] [AC1] 中性色 14 级 | 中性色级数=14 期望=14
+[PASS] [AC1] 中性色档位恰为 1..14 连续无缺 | 档位=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+[PASS] [AC1] 94 个变量名互不重复 | 去重后=94 原始=94
+[PASS] [AC1] 没有工单之外的多余支系 | 多余支系=无
+[PASS] [AC1] Figma 集合名为 color | collection='color'
+[PASS] [AC1] 94 个变量 resolvedType 全为 COLOR 且值含 r/g/b/a 四键 | 类型错=0 个 值缺键=0 个 首个='COLOR'
+[PASS] [AC1] 工单点名的三个变量名逐字存在 | 逐个存在={'color/brand/6': True, 'color/neutral/13': True, 'color/success/6': True}
+[PASS] [AC2] 色值表行数等于 94 | 行数=94 期望=94
+[PASS] [AC2] 色值表变量名与 Figma 变量逐名相同 | 表内=94 变量集合=94 差集=空
+[PASS] [AC2] 94 行每行 HEX/RGB/HSL/CMYK 四套数值都非空 | 四套齐全=94 行 缺项=0 行 逐对象取值=brand=#1F6FEB|rgb(31, 111, 235)|hsl(216, 84%, 52%)|87/53/0/8 brand-secondary-1=#6B4EFF|rgb(107, 78, 255)|hsl(250, 100%, 65%)|58/69/0/0 brand-secondary-2=#0E9F6E|rgb(14, 159, 110)|hsl(160, 84%, 34%)|91/0/31/38 brand-accent=#E8590C|rgb(232, 89, 12)|hsl(21, 90%, 48%)|0/62/95/9 success=#16A34A|rgb(22, 163, 74)|hsl(142, 76%, 36%)|87/0/55/36 warning=#F59E0B|rgb(245, 158, 11)|hsl(38, 92%, 50%)|0/36/96/4 error=#DC2626|rgb(220, 38, 38)|hsl(0, 72%, 51%)|0/83/83/14 info=#0EA5E9|rgb(14, 165, 233)|hsl(199, 89%, 48%)|94/29/0/9
+[PASS] [AC2] HEX 全部为 #RRGGBB 大写六位 | 合规=94 行 不合规=0 行
+[PASS] [AC2] 从 HEX 独立重算 RGB/HSL/CMYK 与表内字符串逐字相等 | 逐字相等=94 行 不一致=0 行 []
+[PASS] [AC2] 每个颜色都有印刷专色参考编号 | 有专色参考=94 行 缺=0 行
+[PASS] [范围] 专色参考编号 94 个互不重复（同族同档唯一） | 编号数=94 去重后=94 重号=无
+[PASS] [AC3] 对比度表不少于 30 组（逐组统计） | 组数=43 下限=30 逐组标禁止的实测值=C16=4.32:1 C30=2.10:1 C36=2.71:1 C37=2.10:1 C39=1.89:1 C40=2.39:1
+[PASS] [AC3] 正文组合全部不低于 4.5:1 或已标为禁止 | 正文组数=25 达标=24 标禁止=1 漏标=0 []
+[PASS] [AC3] 大字号与图形组合全部不低于 3:1 或已标为禁止 | 大字号与图形=18 组 达标=13 标禁止=5 漏标=0
+[PASS] [AC3] 判定与阈值由对比度实算得出，不是写死的 | 自洽=43 组 不自洽=0 组 []
+[PASS] [AC3] 每个禁止组合都给出同族替代档位 | 禁止组=6 有替代=6 无替代=0
+[PASS] [AC3] 对比度表引用的 token 全部存在于变量集合 | 引用 token 种类=26 未定义=0 []
+[PASS] [AC3] 从两个 HEX 独立重算的对比度与表中数值一致 | 一致=43 组 偏差>0.005=0 组 []
+[PASS] [AC4] 4 个品牌色第 6 级变量值与色值表 HEX 完全一致（逐支核对） | 逐支取值=color/brand/6=#1F6FEB(变量)/#1F6FEB(表) color/brand-secondary-1/6=#6B4EFF(变量)/#6B4EFF(表) color/brand-secondary-2/6=#0E9F6E(变量)/#0E9F6E(表) color/brand-accent/6=#E8590C(变量)/#E8590C(表)
+[PASS] [AC4] tokens.json 里同样 4 个值与色值表一致 | 不一致=0 个
+[PASS] [AC4] 八支基准色第 6 级逐字符等于 spec 给定色 | 八支={"brand": "#1F6FEB", "brand-secondary-1": "#6B4EFF", "brand-secondary-2": "#0E9F6E", "brand-accent": "#E8590C", "success": "#16A34A", "warning": "#F59E0B", "error": "#DC2626", "info": "#0EA5E9"} 不一致=0
+[PASS] [范围] 每支色阶内（彩度不低于 0.03 的档位）色相极差不超过 2 度 | 极差逐支={"brand": 0.74, "brand-secondary-1": 0.86, "brand-secondary-2": 0.86, "brand-accent": 1.3, "success": 0.55, "warning": 1.65, "error": 0.87, "info": 0.87} 最大=1.65 度 排除的近灰档={"brand": ["1(C=0.021)"], "brand-secondary-1": ["1(C=0.021)"], "brand-accent": ["1(C=0.019)"], "warning": ["1(C=0.017)"], "error": ["1(C=0.021)"], "info": ["1(C=0.017)"]}
+[PASS] [范围] 10 级色阶亮度严格单调递减（第 1 级最浅、第 10 级最深） | 八支单调=8 破坏单调=0 []
+[PASS] [范围] 版面使用比例合计为 100% | 逐项=[62, 14, 12, 7, 4, 1] 合计=100
+[PASS] [范围] CIEDE2000 与 Sharma 标准向量逐组一致 | 标准向量=10 组 一致=10 偏差超限=0
+[PASS] [范围] WCAG 对比度与标准取值一致 | 标准组=3 偏差超限=0 []
+[PASS] [范围] docs/color_index.json 与 Figma 变量逐名同值（94 条） | 索引条数=94 不一致=0 []
+[PASS] [范围] 两个 __init__.py 都在且非空（打包与 gitignore 不得误排除） | 逐项=pkg/__init__.py=10 tests/__init__.py=0
+[PASS] [范围] 工单点名的交付物逐项存在且达到最小体积 | 逐项=color_table.csv=13772 color_table.xlsx=18302 contrast_table.csv=4914 05_color_system.pdf=15202 05_color_system.html=28507 figma_variables.json=27561 tokens.json=9805 README.md=4877 ACCEPTANCE.md=10004 DATA_PROVENANCE.md=2873 缺项=0 []
+[PASS] [范围] 文本交付件全部为纯 LF（无 CR 字节） | 受检文件=39 含 CR=0 []
+[PASS] [范围] 规范页 PDF 页数不少于 4 且中文可提取 | 页数=4 中文可提取=True 提取字符=5204
+[PASS] [范围] ACCEPTANCE.md 收齐全部证据行（含范围类） | 文档内证据行=40 本次断言=37 其中范围类=14
+[PASS] [范围] 单元测试全部通过且计数自洽 | PASSED 行=56 passed 汇总=56 FAILED 行=0 退出码=0
+[PASS] [范围] 重跑 gen.py 后全部产物一致（文本逐字节 / xlsx 逐单元格） | 产物=12 个 变化=0 个 []
+
+SUMMARY 40/40 PASS
+
+### python3 -m pytest
+........................................................                 [100%]
+56 passed in 0.45s
+
+### 跑完全套后再校验
+37
+
+### 产物 sha256（与 Windows 逐字节比对）
+cf7355ef0c9cdd47c96c11ef6724300676dcc265998683af3167d4efa935ba21  docs/color_table.csv
+5ad190e1bada50ec5a6f0b8c4630ab7c9a107a9039b329dcadb5f12bc8ce1d53  docs/contrast_table.csv
+be224efc70df262b17de55b0ac58e4ca6bc4e21e7f13b56ff7f027763dbc92bf  docs/05_color_system.pdf
+1a14e7a5020342f2e150455568434c39170bd9f3dd56d6f33cb4a9ee6260daf5  docs/05_color_system.html
+8f937af266b87f4c4a5ffa0d4107bcf65af5b0dec15e947d4322584bb3ade51f  tokens/figma_variables.json
+84554f2d6286c7b10b2a8bfe489a89d0d5539c350b55a94d6fe4791fd9fb6bd1  tokens/tokens.json
+7f606e53bfbeaeb528b9cb7f4b17b01eeba7bec60bdd36c0043b473c837e420c  docs/color_index.json
+9fc1225dfb3acf4c35167e833f8b09a281c27d365a95a01424b193f9fd9ca035  docs/color_table.xlsx

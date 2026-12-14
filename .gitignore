@@ -1,0 +1,16 @@
+# 本地私有件与运行产物（显式列出，不用 _* 通配）
+# ★ 教训：`_*` 会连 `__init__.py`/`__main__.py` 一起忽略（它们也以 _ 开头），
+#   买家 clone 后 `sha256sum -c` 会报 2 条 FAILED open or read。
+#   gitignore 的 `!__init__.py` 反选在多层目录下并不可靠，直接避开通配最稳。
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.hypothesis/
+_pgdata*/
+_pgsock*/
+_proposal.txt
+_message.txt
+_solution.txt
+_*.log
+dist/*.tmp

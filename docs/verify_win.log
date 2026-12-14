@@ -1,0 +1,125 @@
+# Windows 侧完整运行记录
+#
+# 环境：Windows-10-10.0.22631-SP0 / Python 3.11.7
+# 生成时间：2026-12-14 14:28:10
+#
+# 跑法：在仓库根目录按下面顺序执行即可复现。
+# 说明：本文件与 verify_ubuntu.log 是最后加入 docs/ 的，所以日志里
+#       「受检文件 N」比最终包内实际可扫描文件数少 2，属预期。
+# 本文件不记录交付 zip 自身的字节数与 sha256（写在交付说明里，包内自指会自相矛盾）。
+#
+$ python tools/gen.py
+variables=94 colors=94 contrast=43 pdf_pages=5
+
+--- gen: rc=0 用时=1.3s
+
+$ python tools/verify.py
+[PASS] [AC1] 变量总数等于工单要求的 94 | 变量数=94 期望=94
+[PASS] [AC1] 品牌色四支各 10 级 | 逐支计数={"brand": 10, "brand-secondary-1": 10, "brand-secondary-2": 10, "brand-accent": 10} 期望每支=10
+[PASS] [AC1] 语义色四类各 10 级 | 逐类计数={"success": 10, "warning": 10, "error": 10, "info": 10} 期望每类=10
+[PASS] [AC1] 中性色 14 级 | 中性色级数=14 期望=14
+[PASS] [AC1] 中性色档位恰为 1..14 连续无缺 | 档位=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+[PASS] [AC1] 94 个变量名互不重复 | 去重后=94 原始=94
+[PASS] [AC1] 没有工单之外的多余支系 | 多余支系=无
+[PASS] [AC1] Figma 集合名为 color | collection='color'
+[PASS] [AC1] 94 个变量 resolvedType 全为 COLOR 且值含 r/g/b/a 四键 | 类型错=0 个 值缺键=0 个 首个='COLOR'
+[PASS] [AC1] 工单点名的三个变量名逐字存在 | 逐个存在={'color/brand/6': True, 'color/neutral/13': True, 'color/success/6': True}
+[PASS] [AC2] 色值表行数等于 94 | 行数=94 期望=94
+[PASS] [AC2] 色值表变量名与 Figma 变量逐名相同 | 表内=94 变量集合=94 差集=空
+[PASS] [AC2] 94 行每行 HEX/RGB/HSL/CMYK 四套数值都非空 | 四套齐全=94 行 缺项=0 行 逐对象取值=brand=#1F6FEB|rgb(31, 111, 235)|hsl(216, 84%, 52%)|87/53/0/8 brand-secondary-1=#6B4EFF|rgb(107, 78, 255)|hsl(250, 100%, 65%)|58/69/0/0 brand-secondary-2=#0E9F6E|rgb(14, 159, 110)|hsl(160, 84%, 34%)|91/0/31/38 brand-accent=#E8590C|rgb(232, 89, 12)|hsl(21, 90%, 48%)|0/62/95/9 success=#16A34A|rgb(22, 163, 74)|hsl(142, 76%, 36%)|87/0/55/36 warning=#F59E0B|rgb(245, 158, 11)|hsl(38, 92%, 50%)|0/36/96/4 error=#DC2626|rgb(220, 38, 38)|hsl(0, 72%, 51%)|0/83/83/14 info=#0EA5E9|rgb(14, 165, 233)|hsl(199, 89%, 48%)|94/29/0/9
+[PASS] [AC2] HEX 全部为 #RRGGBB 大写六位 | 合规=94 行 不合规=0 行
+[PASS] [AC2] 从 HEX 独立重算 RGB/HSL/CMYK 与表内字符串逐字相等 | 逐字相等=94 行 不一致=0 行 []
+[PASS] [AC2] 每个颜色都有印刷专色参考编号 | 有专色参考=94 行 缺=0 行
+[PASS] [范围] 专色参考编号 94 个互不重复（同族同档唯一） | 编号数=94 去重后=94 重号=无
+[PASS] [AC3] 对比度表不少于 30 组（逐组统计） | 组数=43 下限=30 逐组标禁止的实测值=C16=4.32:1 C30=2.10:1 C36=2.71:1 C37=2.10:1 C39=1.89:1 C40=2.39:1
+[PASS] [AC3] 正文组合全部不低于 4.5:1 或已标为禁止 | 正文组数=25 达标=24 标禁止=1 漏标=0 []
+[PASS] [AC3] 大字号与图形组合全部不低于 3:1 或已标为禁止 | 大字号与图形=18 组 达标=13 标禁止=5 漏标=0
+[PASS] [AC3] 判定与阈值由对比度实算得出，不是写死的 | 自洽=43 组 不自洽=0 组 []
+[PASS] [AC3] 每个禁止组合都给出同族替代档位 | 禁止组=6 有替代=6 无替代=0
+[PASS] [AC3] 对比度表引用的 token 全部存在于变量集合 | 引用 token 种类=26 未定义=0 []
+[PASS] [AC3] 从两个 HEX 独立重算的对比度与表中数值一致 | 一致=43 组 偏差>0.005=0 组 []
+[PASS] [AC4] 4 个品牌色第 6 级变量值与色值表 HEX 完全一致（逐支核对） | 逐支取值=color/brand/6=#1F6FEB(变量)/#1F6FEB(表) color/brand-secondary-1/6=#6B4EFF(变量)/#6B4EFF(表) color/brand-secondary-2/6=#0E9F6E(变量)/#0E9F6E(表) color/brand-accent/6=#E8590C(变量)/#E8590C(表)
+[PASS] [AC4] tokens.json 里同样 4 个值与色值表一致 | 不一致=0 个
+[PASS] [AC4] 八支基准色第 6 级逐字符等于 spec 给定色 | 八支={"brand": "#1F6FEB", "brand-secondary-1": "#6B4EFF", "brand-secondary-2": "#0E9F6E", "brand-accent": "#E8590C", "success": "#16A34A", "warning": "#F59E0B", "error": "#DC2626", "info": "#0EA5E9"} 不一致=0
+[PASS] [范围] 每支色阶内（彩度不低于 0.03 的档位）色相极差不超过 2 度 | 极差逐支={"brand": 0.74, "brand-secondary-1": 0.86, "brand-secondary-2": 0.86, "brand-accent": 1.3, "success": 0.55, "warning": 1.65, "error": 0.87, "info": 0.87} 最大=1.65 度 排除的近灰档={"brand": ["1(C=0.021)"], "brand-secondary-1": ["1(C=0.021)"], "brand-accent": ["1(C=0.019)"], "warning": ["1(C=0.017)"], "error": ["1(C=0.021)"], "info": ["1(C=0.017)"]}
+[PASS] [范围] 10 级色阶亮度严格单调递减（第 1 级最浅、第 10 级最深） | 八支单调=8 破坏单调=0 []
+[PASS] [范围] 版面使用比例合计为 100% | 逐项=[62, 14, 12, 7, 4, 1] 合计=100
+[PASS] [范围] CIEDE2000 与 Sharma 标准向量逐组一致 | 标准向量=10 组 一致=10 偏差超限=0
+[PASS] [范围] WCAG 对比度与标准取值一致 | 标准组=3 偏差超限=0 []
+[PASS] [范围] docs/color_index.json 与 Figma 变量逐名同值（94 条） | 索引条数=94 不一致=0 []
+[PASS] [范围] 两个 __init__.py 都在且非空（打包与 gitignore 不得误排除） | 逐项=pkg/__init__.py=10 tests/__init__.py=0
+[PASS] [范围] 工单点名的交付物逐项存在且达到最小体积 | 逐项=color_table.csv=13772 color_table.xlsx=18302 contrast_table.csv=4914 05_color_system.pdf=15202 05_color_system.html=28507 figma_variables.json=27561 tokens.json=9805 README.md=4877 ACCEPTANCE.md=10004 DATA_PROVENANCE.md=2873 缺项=0 []
+[PASS] [范围] 文本交付件全部为纯 LF（无 CR 字节） | 受检文件=39 含 CR=0 []
+[PASS] [范围] 规范页 PDF 页数不少于 4 且中文可提取 | 页数=4 中文可提取=True 提取字符=5204
+[PASS] [范围] ACCEPTANCE.md 收齐全部证据行（含范围类） | 文档内证据行=40 本次断言=37 其中范围类=14
+[PASS] [范围] 单元测试全部通过且计数自洽 | PASSED 行=56 passed 汇总=56 FAILED 行=0 退出码=0
+[PASS] [范围] 重跑 gen.py 后全部产物一致（文本逐字节 / xlsx 逐单元格） | 产物=12 个 变化=0 个 []
+
+SUMMARY 40/40 PASS
+
+--- verify: rc=0 用时=5.2s
+
+$ python -m pytest -v --no-header -p no:cacheprovider -o addopts=
+============================= test session starts =============================
+collecting ... collected 56 items
+
+tests/test_scale.py::test_ac4_level6_equals_base[accent] PASSED          [  1%]
+tests/test_scale.py::test_ac4_level6_equals_base[sec2] PASSED            [  3%]
+tests/test_scale.py::test_scale_lightness_monotonic PASSED               [  5%]
+tests/test_scale.py::test_ac1_semantic_each_10[warning] PASSED           [  7%]
+tests/test_scale.py::test_ac4_level6_equals_base[error] PASSED           [  8%]
+tests/test_scale.py::test_ac1_total_is_94 PASSED                         [ 10%]
+tests/test_scale.py::test_ac1_brand_each_10[brand] PASSED                [ 12%]
+tests/test_scale.py::test_ac4_level6_equals_base[sec1] PASSED            [ 14%]
+tests/test_scale.py::test_ac1_semantic_each_10[error] PASSED             [ 16%]
+tests/test_scale.py::test_ac4_level6_equals_base[brand] PASSED           [ 17%]
+tests/test_scale.py::test_ac1_brand_each_10[brand-secondary-2] PASSED    [ 19%]
+tests/test_scale.py::test_ac1_semantic_each_10[success] PASSED           [ 21%]
+tests/test_scale.py::test_ac1_brand_each_10[brand-secondary-1] PASSED    [ 23%]
+tests/test_scale.py::test_ac1_semantic_each_10[info] PASSED              [ 25%]
+tests/test_scale.py::test_ac4_level6_equals_base[warning] PASSED         [ 26%]
+tests/test_scale.py::test_ac1_brand_each_10[brand-accent] PASSED         [ 28%]
+tests/test_scale.py::test_ac1_neutral_14 PASSED                          [ 30%]
+tests/test_scale.py::test_ac2_annotate_four_sets PASSED                  [ 32%]
+tests/test_scale.py::test_neutral_levels_unique PASSED                   [ 33%]
+tests/test_scale.py::test_ac4_level6_equals_base[success] PASSED         [ 35%]
+tests/test_scale.py::test_ac4_level6_equals_base[info] PASSED            [ 37%]
+tests/test_scale.py::test_scale_hue_stable PASSED                        [ 39%]
+tests/test_artifacts.py::test_ac2_table_has_94_rows_and_four_sets PASSED [ 41%]
+tests/test_artifacts.py::test_ac4_variable_value_equals_table[accent] PASSED [ 42%]
+tests/test_artifacts.py::test_ac4_variable_value_equals_table[sec2] PASSED [ 44%]
+tests/test_artifacts.py::test_ac4_variable_value_equals_table[sec1] PASSED [ 46%]
+tests/test_artifacts.py::test_deliverables_exist PASSED                  [ 48%]
+tests/test_artifacts.py::test_ac4_variable_value_equals_table[brand] PASSED [ 50%]
+tests/test_artifacts.py::test_text_artifacts_are_lf_only PASSED          [ 51%]
+tests/test_artifacts.py::test_ac2_table_names_match_figma PASSED         [ 53%]
+tests/test_artifacts.py::test_contract_json_has_no_client_name PASSED    [ 55%]
+tests/test_artifacts.py::test_ac1_literal_example_names_exist PASSED     [ 57%]
+tests/test_artifacts.py::test_ac4_tokens_json_agrees PASSED              [ 58%]
+tests/test_artifacts.py::test_ac1_figma_collection_name_and_count PASSED [ 60%]
+tests/test_contrast.py::test_ac3_verdict_derived_not_hardcoded PASSED    [ 62%]
+tests/test_contrast.py::test_ac3_at_least_30 PASSED                      [ 64%]
+tests/test_contrast.py::test_ac3_forbidden_set_is_exactly_six PASSED     [ 66%]
+tests/test_contrast.py::test_ac3_ratio_recomputed_matches PASSED         [ 67%]
+tests/test_contrast.py::test_ac3_thresholds_are_locked PASSED            [ 69%]
+tests/test_contrast.py::test_ac3_tokens_defined PASSED                   [ 71%]
+tests/test_contrast.py::test_ac3_body_all_pass_or_forbidden PASSED       [ 73%]
+tests/test_contrast.py::test_ac3_large_graphic_all_pass_or_forbidden PASSED [ 75%]
+tests/test_contrast.py::test_ac3_forbidden_has_suggestion PASSED         [ 76%]
+tests/test_color.py::test_ac3_contrast_standard[gray767] PASSED          [ 78%]
+tests/test_color.py::test_ac3_contrast_standard[gray777] PASSED          [ 80%]
+tests/test_color.py::test_ac2_hex_roundtrip_94_samples PASSED            [ 82%]
+tests/test_color.py::test_ac3_contrast_standard[black-white] PASSED      [ 83%]
+tests/test_color.py::test_ac3_contrast_standard[brand6-pagebg] PASSED    [ 85%]
+tests/test_color.py::test_ac2_hsl_roundtrip PASSED                       [ 87%]
+tests/test_color.py::test_ac2_cmyk_black_branch PASSED                   [ 89%]
+tests/test_color.py::test_oklab_roundtrip_brand[brand] PASSED            [ 91%]
+tests/test_color.py::test_oklab_roundtrip_brand[sec2] PASSED             [ 92%]
+tests/test_color.py::test_ac3_contrast_standard[brand6-white] PASSED     [ 94%]
+tests/test_color.py::test_gamut_fit_keeps_hue PASSED                     [ 96%]
+tests/test_color.py::test_oklab_roundtrip_brand[accent] PASSED           [ 98%]
+tests/test_color.py::test_oklab_roundtrip_brand[sec1] PASSED             [100%]
+
+============================= 56 passed in 0.71s ==============================
+
+--- pytest: rc=0 用时=2.1s

@@ -1,0 +1,48 @@
+# SHA256SUMS —— 本清单不列自身。
+#
+# 下列文件按字节校验，用法：sha256sum -c SHA256SUMS
+#
+# 有意排除（会被打进 zip，但字节不保证跨平台/跨运行稳定）：
+#   - ACCEPTANCE.md                由 verify 输出派生，其中的计数读数会随文件数变化
+#   - SHA256SUMS                   校验和清单不列自身，否则 sha256sum -c 恒有 1 条 FAILED
+#   - docs/color_table.xlsx        xlsx 是 zip 容器，条目带本地时间与 create_system，重跑字节就变
+#   - docs/verify_ubuntu.log       运行快照，随重新运行而变
+#   - docs/verify_win.log          运行快照，随重新运行而变
+#
+22507f40c565cbed9e57517310f4ff48d978545a12d303fac484e8e4ea7224ff  .gitignore
+bb63185b0053499a2bfe183e62ef270de741bacc7d5eed5d781a91fa093fca6e  CROSS_PLATFORM.md
+de053da8dab4d67522d736d6f3cd7ea18cdfb3aa136c3aacb6d488443de05713  DATA_PROVENANCE.md
+12f86566fd16239c026bab39b5759e0cfefddaab15bf861ce6021d1991a1145d  README.md
+1a14e7a5020342f2e150455568434c39170bd9f3dd56d6f33cb4a9ee6260daf5  docs/05_color_system.html
+be224efc70df262b17de55b0ac58e4ca6bc4e21e7f13b56ff7f027763dbc92bf  docs/05_color_system.pdf
+7f606e53bfbeaeb528b9cb7f4b17b01eeba7bec60bdd36c0043b473c837e420c  docs/color_index.json
+cf7355ef0c9cdd47c96c11ef6724300676dcc265998683af3167d4efa935ba21  docs/color_table.csv
+5ad190e1bada50ec5a6f0b8c4630ab7c9a107a9039b329dcadb5f12bc8ce1d53  docs/contrast_table.csv
+ec2e320b8fd650c5f5f15672ccc4c850b31aaf2f0d18745d6255895fedebe68e  docs/verify_inject.log
+284a6e39412c84f797414ac21801190c90a94839aeb892ebacd80edef720a74c  docs/verify_mutate.log
+8b3a64f61cc1e88524d287e13f8aea18dcedaeb3900228b61545e8c71cc05d6b  pkg/__init__.py
+84ff97bdcc2994ec5940689cc2cd1aa1a7bbdedae994472a855d7c2749aca7f7  pkg/checks.py
+9ce835cc3367911596151a851bad5bad26267acb4c5e598eac544c8cce3a5116  pkg/color.py
+e43d95fe5b83bb1230b10e17242c1c6ef73829ff91a9ef645822e9dcd0ce0925  pkg/contrast.py
+c7777f2de61fba346fe200d7c9a8f0e89a8cbb3941dd998167950be60a0cc7b0  pkg/deltae.py
+9bb7949c37c8b88c3dca381d8a48d3a12aae5a851885a6841362e839b55a0518  pkg/paths.py
+b9e54dc03379c1ca4597111a192b6ec8f7ead9834e59289359f912e8c00c73c7  pkg/pdf.py
+b4b86ba448446050480efa93598ef31c288ffcd483c9ad72687ad2749f082245  pkg/render.py
+4b4f272527dd2751c896fcc704dee497366c4784b0d433f041773056607b9af4  pkg/scale.py
+5417c220245130ba62f623c101f51aee590968902adaf9c935d633cf023b3081  pkg/tokens.py
+efcce6f55356a0fdaf6f9631b9d9a9a92fd1caba8ddce5809b8a77bb998cc3ba  pytest.ini
+19eaee9af8a4512d258eb61d9ca0007793b6a13e62b533fe2dc3a2ae26a3109e  spec.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  tests/__init__.py
+ae8223d6f8624e6c2770da74a426e04fda8116439b7e275a4c529fda0f042fa1  tests/test_artifacts.py
+b1188c4c7c8659704e3e00022c823dc3ed255011fed082d43da7e936ce4cc562  tests/test_color.py
+f8ac5232bb5530f44d97ceb3a9fdde9e9d4dc024da4522e905158fe722137693  tests/test_contrast.py
+44129f0497b7aa425614017593d7900ec3ff6c36adddef451624b3a2570f0fdd  tests/test_scale.py
+8f937af266b87f4c4a5ffa0d4107bcf65af5b0dec15e947d4322584bb3ade51f  tokens/figma_variables.json
+84554f2d6286c7b10b2a8bfe489a89d0d5539c350b55a94d6fe4791fd9fb6bd1  tokens/tokens.json
+ebcec6c7f37ec02369222d732f27372fc1ae8033a9eaed0ce07f898e2463d1ef  tools/build_docs.py
+0b96d0f94ae4f8af040c70bdfc434f2480a60513b1253be9334ae5f5ff2cc904  tools/gen.py
+df682c193725f0b32903fba40bdb5d41abe35c31fc96b3430881c61735e1f55b  tools/gen_logs.py
+b059650260f1f379155a2067e74697bf6fee181c37afe6f6abceec7ac7c88864  tools/inject.py
+73568ddd2c4c45e7fc9968c1ce609b277ec47714bb6a3d83c8dd759c934cf027  tools/make_zip.py
+e1c23f4bbd24c414621b9a8045a3feb8145913031874e2bce0bc15b0f788f5cb  tools/mutate.py
+58b671ffc4ba2724e3936d47be694ccb7e97286c9cf93298866350b7d444b690  tools/verify.py
